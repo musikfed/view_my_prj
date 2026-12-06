@@ -38,17 +38,27 @@
   const supported = ["ru","en","zh","de","hi","fr","fi","ko","ja","it","be"];
   const params = new URLSearchParams(location.search);
   const pathLocale = location.pathname.match(/^\/view_my_prj\/(ru|en|zh|de|hi|fr|fi|ko|ja|it|be)\/?$/)?.[1];
-  const selected = params.get("lang");
+  const selected = (params.get("lang") || "").toLowerCase();
   const isProject = document.body.dataset.page === "project";
-  const isLanding = !isProject && !pathLocale;
-  const lang = pathLocale || (supported.includes(selected) ? selected : "ru");
-  document.documentElement.lang = lang === "zh" ? "zh-Hans" : lang;
+  const isLanding = !isProject && !pathLocale && (location.pathname === BASE || location.pathname === BASE + "index.html" || location.pathname === BASE.slice(0,-1));
+  const preferences = navigator.languages?.length ? navigator.languages : (navigator.language ? [navigator.language] : []);
+  const preferred = preferences.map(v => v.toLowerCase().split("-")[0]).find(v => supported.includes(v)) || (preferences.length ? "en" : "ru");
+  const lang = pathLocale || (supported.includes(selected) ? selected : (isLanding ? preferred : "ru"));
 
-  // Old query-based catalog URLs are retained but lead to one stable indexable URL.
-  if (isLanding && supported.includes(selected)) {
-    location.replace(BASE + selected + "/" + location.hash);
+  function catalogDestination(language) {
+    const next = new URLSearchParams(location.search);
+    next.delete("lang");
+    const query = next.toString();
+    return BASE + language + "/" + (query ? "?" + query : "") + location.hash;
+  }
+  // Automatically select only on the entry page; explicit locale URLs stay stable.
+  // Static HTML stays readable without JavaScript; keep attribution parameters.
+  if (isLanding && (supported.includes(selected) || lang !== "ru")) {
+    location.replace(catalogDestination(lang));
     return;
   }
+  document.documentElement.lang = lang === "zh" ? "zh-Hans" : lang;
+
   document.querySelectorAll("a[data-personal-site]").forEach(a => {
     a.href = "https://musikfed.github.io/my_self/" + lang + "/";
   });
@@ -80,26 +90,9 @@
         if (picker.value === "ru") url.searchParams.delete("lang");
         else url.searchParams.set("lang", picker.value);
         location.assign(url.pathname + url.search + url.hash);
-      } else location.assign(BASE + picker.value + "/" + location.hash);
+      } else location.assign(catalogDestination(picker.value));
     });
   }
-  if (isLanding && !selected) {
-    // Approximate browser LANGUAGE rather than IP country; keep this optional
-    // to avoid redirecting search bots and hiding any translated pages.
-    const browserLanguages = navigator.languages?.length ? navigator.languages : [navigator.language||"ru"];
-    const preferred = browserLanguages.map(x => x.toLowerCase().split("-")[0]).find(x => supported.includes(x));
-    if (preferred && preferred !== "ru") {
-      const note = document.createElement("div");
-      note.className = "locale-suggestion";
-      note.style.cssText = "margin:12px auto 0;max-width:1150px;padding:10px 16px;border:1px solid #41515f;border-radius:8px;color:#e4edf5";
-      const link = document.createElement("a");
-      link.href = BASE + preferred + "/";
-      link.textContent = "🌐 " + (picker?.querySelector('option[value="'+preferred+'"]')?.textContent || preferred) + " — Choose language";
-      note.appendChild(link);
-      document.querySelector("header.site-head")?.insertAdjacentElement("afterend",note);
-    }
-  }
-
   fetch(BASE + "data/i18n.json", {cache:"force-cache"})
     .then(r => {if(!r.ok) throw new Error("Translation dictionary unavailable"); return r.json()})
     .then(data => {
