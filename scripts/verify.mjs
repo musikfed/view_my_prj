@@ -166,3 +166,7 @@ assert(home.includes('href="/view_my_prj/agentos/"'), 'AgentOS feature link miss
 assert(agentos.includes('UI PROTOTYPE') && agentos.includes('NOT CONNECTED'), 'AgentOS prototype status missing');
 assert(!(/\b(?:fetch|WebSocket|XMLHttpRequest|EventSource)\s*\(/.test(agentos)), 'AgentOS demo must not issue external requests');
 assert(read('sitemap.xml').includes('https://musikfed.github.io/view_my_prj/agentos/'), 'AgentOS sitemap link missing');
+
+assert(!/peginelab/i.test(agentos), 'AgentOS standalone page must not use lab branding');
+assert(home.includes('href="/view_my_prj/agentos/?demo=1"'), 'AgentOS demo button missing');
+for(const marker of ['data-panel="9"','demoStart','demoApprove','demoReject','demoReset','demoScenarios']) assert(agentos.includes(marker), 'AgentOS demo control missing: '+marker);
