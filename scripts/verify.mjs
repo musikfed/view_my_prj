@@ -141,8 +141,8 @@ for (const htmlFile of publishedFiles) {
   }
 }
 assert(publishedFiles.length>=26, 'All project and read-only preview HTML pages must exist');
-assert(read('sitemap.xml').match(/<url>/g)?.length===32,
-  'Search sitemap must include eleven localized catalog pages and twenty-one original projects');
+assert(read('sitemap.xml').match(/<url>/g)?.length===33,
+  'Search sitemap must include eleven localized catalogs, twenty-one original projects and AgentOS');
 const previews = d.projects.filter(p=>p.preview).length;
 const realVisuals = d.projects.filter(p=>p.preview || p.image).length;
 console.log('Verified '+d.projects.length+' independent project pages, '+previews+
@@ -159,3 +159,10 @@ for (const lang of supported) {
   assert(page.includes('lang="'+(lang==='zh'?'zh-Hans':lang)+'"'), 'Bad HTML lang for '+lang);
   assert(page.includes('data-project="achewiw"'), 'Translated project content absent for '+lang);
 }
+
+// AgentOS is a featured R&D prototype, separate from the verified 21-project catalog.
+const agentos = read('agentos/index.html');
+assert(home.includes('href="/view_my_prj/agentos/"'), 'AgentOS feature link missing');
+assert(agentos.includes('UI PROTOTYPE') && agentos.includes('NOT CONNECTED'), 'AgentOS prototype status missing');
+assert(!(/\b(?:fetch|WebSocket|XMLHttpRequest|EventSource)\s*\(/.test(agentos)), 'AgentOS demo must not issue external requests');
+assert(read('sitemap.xml').includes('https://musikfed.github.io/view_my_prj/agentos/'), 'AgentOS sitemap link missing');
