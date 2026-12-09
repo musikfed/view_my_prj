@@ -164,7 +164,7 @@ html{scroll-behavior:smooth}
 #newBuild[hidden]{display:none!important}
 
 
-/* UNIFIED PEGiNELAB WORKSPACE: identical project header, bar and subtabs.
+/* UNIFIED musikfed WORKSPACE: identical project header, bar and subtabs.
    Different source/operations remain distinct; visual language is shared. */
 :root{
   --factory-radius:14px;
