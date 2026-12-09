@@ -70,6 +70,8 @@ def build(check: bool) -> None:
         if len(ui) < 14:
             raise SystemExit("Short translation dictionary: " + lang)
         page = source
+        if lang != "ru":
+            page = page.replace("<section class=\"hero-catalog\" aria-label=\"Профессиональный профиль\"><h2><strong>PET-ПРОЕКТЫ · MVP · R&amp;D</strong></h2><p>Мои собственные AI/LLM-разработки — прототипы и экспериментальные стенды, а не коммерчески подтверждённые продукты. Массовое развитие рынка генеративного AI ускорилось с 2025 года. Опыта коммерциализации собственной AI-платформы пока нет; есть опыт разработки, внедрения и эксплуатации информационных систем, установки и восстановления готовых решений.</p><p>Разрабатываю ТЗ и технико-экономические расчёты (ТЭО/TCO): аренда или приобретение мощностей, внедрение, трудозатраты, токены, энергопотребление в кВт·ч и эксплуатационные расходы. Предыдущий коммерческий успех не гарантирует его повторения в другом проекте; проверяю результат на MVP и измеримых показателях.</p></section>", "<section class=\"hero-catalog\" aria-label=\"Professional profile\"><h2><strong>PET PROJECTS · MVP · R&amp;D</strong></h2><p>My own AI/LLM projects are prototypes and experimental testbeds, not commercially validated products. Broad adoption of generative AI accelerated from 2025. I have not yet commercialized my own AI platform; my experience includes developing, deploying and operating IT systems and installing and repairing existing solutions.</p><p>I prepare technical specifications and feasibility/TCO estimates: infrastructure rental or purchase, implementation, labor, tokens, energy in kWh and operating costs. Past commercial success does not guarantee success in a different project; I validate results through MVPs and measurable outcomes.</p></section>")
         # SSR instead of JS-only translation: search bots see the actual language.
         def translate_tag(match: re.Match[str]) -> str:
             value = ui[int(match.group(2))]
@@ -101,8 +103,8 @@ def build(check: bool) -> None:
         page = re.sub(r'aria-label="[^"]* проектов"', 'aria-label="' + html.escape(CHOOSE[lang]) + '"', page)
         # The browser can choose any locale; no country/IP redirect is needed.
         page = page.replace('<html lang="ru">', '<html lang="' + SITE_LANG.get(lang, lang) + '">', 1)
-        title = ui[0] + " | PEGINELAB · Project portfolio"
-        description = ui[1] + " · PEGINELAB — 21 source-backed projects."
+        title = ui[0] + " | musikfed · Project portfolio"
+        description = ui[1] + " · musikfed — 21 source-backed projects."
         page = re.sub(r'<title>[^<]*</title>', '<title>' + html.escape(title) + '</title>', page, count=1)
         page = re.sub(r'<meta name="description" content="[^"]*">',
                       '<meta name="description" content="' + html.escape(description, quote=True) + '">', page, count=1)

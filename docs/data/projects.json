@@ -7,13 +7,12 @@
     "emails": [
       "feudor.lab@yandex.ru",
       "obzorniky@gmail.com"
-    ],
-    "website": "https://peginelab.ru/"
+    ]
   },
   "projects": [
     {
       "id": "ai_draftsman",
-      "title": "PEGINELAB AI Draftsman",
+      "title": "AI Draftsman",
       "eyebrow": "LOCAL AI ART STUDIO · SDXL · SQLITE",
       "kind": "art",
       "accent": "#e99937",
