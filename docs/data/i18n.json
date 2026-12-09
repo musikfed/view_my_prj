@@ -14,7 +14,10 @@
       "Смотреть проект",
       "Открыть сайт проекта",
       "Оригинальный интерфейс · только просмотр",
-      "Об авторе"
+      "Об авторе",
+      "PET-ПРОЕКТЫ · MVP · R&D",
+      "Собственные AI/LLM-разработки — PET-проекты, MVP и экспериментальные стенды, не коммерческие продукты. Массовое развитие рынка генеративного AI ускорилось с 2025 года. Опыта коммерциализации собственной AI-платформы пока нет; есть опыт разработки и внедрения государственных и корпоративных IT-систем, установки, эксплуатации и восстановления готовых решений.",
+      "Подготавливаю ТЗ, ТЭО и TCO: аренда или приобретение мощностей, внедрение, трудозатраты, токены, энергопотребление в кВт·ч и эксплуатационные расходы. Предыдущий коммерческий успех не гарантирует его повторения в другом проекте; проверяю гипотезы на MVP и измеримых результатах."
     ],
     "en": [
       "Projects backed by code",
@@ -30,7 +33,10 @@
       "Explore project",
       "Open project website",
       "Original UI · view only",
-      "About the author"
+      "About the author",
+      "PET PROJECTS · MVP · R&D",
+      "My own AI/LLM work consists of prototypes and experimental testbeds, not commercially validated products. Broad adoption of generative AI accelerated from 2025. I have not yet commercialized my own AI platform; I have experience developing and deploying public-sector and corporate IT systems, and installing, operating and repairing existing solutions.",
+      "I prepare technical specifications and feasibility/TCO estimates: infrastructure rental or purchase, implementation, labor, tokens, energy in kWh and operating costs. Past commercial success does not guarantee success in a different project; I validate hypotheses with MVPs and measurable outcomes."
     ],
     "zh": [
       "基于真实代码的项目",
@@ -46,7 +52,10 @@
       "查看项目",
       "打开项目网站",
       "原始界面 · 仅供查看",
-      "关于作者"
+      "关于作者",
+      "个人项目 · MVP · 研发",
+      "我的 AI/LLM 项目是原型和实验测试平台，并非经商业验证的产品。生成式 AI 的广泛应用从 2025 年起加速。我尚未将自有 AI 平台商业化，但有开发、部署、运行和修复现有 IT 系统的经验。",
+      "提供技术规格与总成本估算：算力租赁或采购、实施、人力、Token、耗电量（kWh）及运营费用。以往商业成功并不保证其他项目成功。"
     ],
     "de": [
       "Projekte auf echter Codebasis",
@@ -62,7 +71,10 @@
       "Projekt ansehen",
       "Projekt-Website öffnen",
       "Originaloberfläche · nur Ansicht",
-      "Über den Autor"
+      "Über den Autor",
+      "PET-PROJEKTE · MVP · R&D",
+      "Eigene AI/LLM-Entwicklungen sind Prototypen und Testumgebungen, keine kommerziell validierten Produkte. Die breite Nutzung generativer KI beschleunigte sich ab 2025. Erfahrung mit Entwicklung, Einführung und Betrieb von IT-Systemen sowie Installation und Wiederherstellung bestehender Lösungen; eine eigene KI-Plattform wurde noch nicht kommerzialisiert.",
+      "Ich erstelle technische Spezifikationen und TCO-Kalkulationen für Miete/Kauf von Infrastruktur, Implementierung, Arbeitsaufwand, Token, Strom in kWh und Betrieb. Früherer kommerzieller Erfolg garantiert keinen Erfolg in anderen Projekten."
     ],
     "hi": [
       "वास्तविक कोड पर आधारित परियोजनाएँ",
@@ -78,7 +90,10 @@
       "परियोजना देखें",
       "परियोजना वेबसाइट खोलें",
       "मूल UI · केवल पूर्वावलोकन",
-      "लेखक के बारे में"
+      "लेखक के बारे में",
+      "व्यक्तिगत परियोजनाएँ · MVP · R&D",
+      "मेरे AI/LLM प्रोजेक्ट प्रोटोटाइप और परीक्षण मंच हैं, व्यावसायिक रूप से प्रमाणित उत्पाद नहीं। 2025 से जनरेटिव AI का व्यापक उपयोग तेज हुआ। अपने AI प्लेटफॉर्म का व्यावसायीकरण अभी नहीं किया है; IT सिस्टम विकसित करने, स्थापित करने, चलाने और सुधारने का अनुभव है।",
+      "तकनीकी विनिर्देश और TCO आकलन: संसाधनों का किराया या खरीद, कार्यान्वयन, श्रम, टोकन, kWh में ऊर्जा और संचालन व्यय। पिछली व्यावसायिक सफलता नए प्रोजेक्ट की सफलता की गारंटी नहीं है।"
     ],
     "fr": [
       "Des projets appuyés sur du vrai code",
@@ -94,7 +109,10 @@
       "Voir le projet",
       "Ouvrir le site du projet",
       "Interface d'origine · consultation uniquement",
-      "À propos de l’auteur"
+      "À propos de l’auteur",
+      "PROJETS PERSONNELS · MVP · R&D",
+      "Mes développements IA/LLM sont des prototypes et des bancs d’essai, pas des produits commercialement validés. L’adoption de l’IA générative s’est accélérée à partir de 2025. Je n’ai pas encore commercialisé ma propre plateforme IA ; j’ai une expérience du développement, du déploiement, de l’exploitation et de la remise en état de systèmes informatiques existants.",
+      "Je prépare les spécifications et les estimations de coût total (location/achat, mise en œuvre, travail, jetons, énergie en kWh et exploitation). Le succès commercial passé ne garantit pas celui d’un autre projet."
     ],
     "fi": [
       "Aitoon koodiin perustuvat projektit",
@@ -110,7 +128,10 @@
       "Tutustu projektiin",
       "Avaa projektisivusto",
       "Alkuperäinen käyttöliittymä · vain esikatselu",
-      "Tietoa tekijästä"
+      "Tietoa tekijästä",
+      "OMAT PROJEKTIT · MVP · T&K",
+      "Omat AI/LLM-projektini ovat prototyyppejä ja testialustoja, eivät kaupallisesti validoituja tuotteita. Generatiivisen tekoälyn laaja käyttöönotto kiihtyi vuodesta 2025. En ole vielä kaupallistanut omaa AI-alustaa; minulla on kokemusta IT-järjestelmien kehittämisestä, käyttöönotosta, ylläpidosta ja korjaamisesta.",
+      "Laadin teknisiä määrittelyjä ja TCO-arvioita: kapasiteetin vuokraus/osto, käyttöönotto, työ, tokenit, energia kWh ja käyttökulut. Aiempi kaupallinen menestys ei takaa uuden hankkeen onnistumista."
     ],
     "ko": [
       "실제 코드 기반 프로젝트",
@@ -126,7 +147,10 @@
       "프로젝트 보기",
       "프로젝트 웹사이트",
       "원본 UI · 보기 전용",
-      "개발자 소개"
+      "개발자 소개",
+      "개인 프로젝트 · MVP · R&D",
+      "자체 AI/LLM 개발은 프로토타입과 실험 환경이며 상업적으로 검증된 제품은 아닙니다. 생성형 AI의 대중적 도입은 2025년부터 가속화되었습니다. 자체 AI 플랫폼의 상용화 경험은 아직 없으며, IT 시스템 개발·배포·운영·복구 경험이 있습니다.",
+      "기술 명세 및 TCO 산정: 인프라 임대·구매, 구현, 인력, 토큰, 전력량(kWh), 운영비. 과거 상업적 성공이 다른 프로젝트의 성공을 보장하지는 않습니다."
     ],
     "ja": [
       "実際のコードに基づくプロジェクト",
@@ -142,7 +166,10 @@
       "プロジェクトを見る",
       "プロジェクトサイトへ",
       "実際の UI · 閲覧のみ",
-      "作者について"
+      "作者について",
+      "個人プロジェクト · MVP · R&D",
+      "独自のAI/LLM開発は試作と実験環境であり、商業的に検証された製品ではありません。生成AIの普及は2025年以降加速しました。独自AI基盤の商用化経験はまだありませんが、ITシステムの開発・導入・運用・復旧の経験があります。",
+      "技術仕様とTCOを算定します。計算資源の賃借・購入、導入、工数、トークン、電力量（kWh）、運用費。過去の商業的成功は別のプロジェクトの成功を保証しません。"
     ],
     "it": [
       "Progetti basati su codice reale",
@@ -158,7 +185,10 @@
       "Esplora progetto",
       "Apri il sito del progetto",
       "Interfaccia originale · solo visualizzazione",
-      "L’autore"
+      "L’autore",
+      "PROGETTI PERSONALI · MVP · R&S",
+      "I miei progetti AI/LLM sono prototipi e ambienti di prova, non prodotti commercialmente validati. L’adozione diffusa dell’AI generativa è accelerata dal 2025. Non ho ancora commercializzato una piattaforma AI proprietaria; ho esperienza nello sviluppo, implementazione, gestione e ripristino di sistemi IT.",
+      "Preparo specifiche tecniche e stime TCO: noleggio/acquisto di risorse, implementazione, lavoro, token, energia in kWh e costi operativi. Il successo commerciale passato non garantisce quello di altri progetti."
     ],
     "be": [
       "Праекты на сапраўдным кодзе",
@@ -174,7 +204,10 @@
       "Паглядзець праект",
       "Адкрыць сайт праекта",
       "Арыгінальны інтэрфейс · толькі прагляд",
-      "Пра аўтара"
+      "Пра аўтара",
+      "PET-ПРАЕКТЫ · MVP · R&D",
+      "Мае AI/LLM-распрацоўкі — прататыпы і эксперыментальныя стэнды, а не камерцыйна правераныя прадукты. Масавае развіццё генератыўнага AI паскорылася з 2025 года. Пакуль няма вопыту камерцыялізацыі ўласнай AI-платформы; ёсць вопыт распрацоўкі, укаранення, эксплуатацыі і аднаўлення IT-сістэм.",
+      "Рыхтую ТЗ, ТЭА і TCO: арэнда або набыццё магутнасцей, укараненне, праца, токены, энергія ў кВт·г і эксплуатацыйныя выдаткі. Папярэдні камерцыйны поспех не гарантуе поспеху іншага праекта."
     ]
   },
   "projects": {
