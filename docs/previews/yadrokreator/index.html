@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
-<title>PegineLab · Firmware Factory</title>
+<title>musikfed · Firmware Factory</title>
 <link rel="stylesheet" href="app.css">
 
 </head>
@@ -13,7 +13,7 @@
 
 <div class="shell">
   <aside class="sidebar">
-    <div class="brand"><div class="brand-mark">P<span>✦</span></div><div><strong>PegineLab</strong><small>FIRMWARE FACTORY</small></div></div>
+    <div class="brand"><div class="brand-mark">P<span>✦</span></div><div><strong>musikfed</strong><small>FIRMWARE FACTORY</small></div></div>
     <div class="sidebar-label">РАБОЧЕЕ ПРОСТРАНСТВО</div>
     <nav aria-label="Навигация">
       <a class="nav active" href="#overview" data-tab="overview"><span>◈</span> Обзор</a>
@@ -29,7 +29,7 @@
   </aside>
   <main class="main">
     <header class="topbar">
-      <div class="bread">PegineLab <span>/</span> <strong id="pageName">Обзор</strong></div>
+      <div class="bread">musikfed <span>/</span> <strong id="pageName">Обзор</strong></div>
       <div class="top-actions"><span class="chip"><span class="led"></span><span id="connection">VPN / LAN</span></span><span class="top-time" id="clock">—</span></div>
     </header>
     <div class="content">
@@ -38,7 +38,7 @@
         <div class="hero"><div><h1>Создавай. <em>Собирай.</em><br>Управляй.</h1><p>Твоя собственная лаборатория прошивок и Linux-ядер на Huananzhi X79. Каждая сборка под контролем.</p>
           <div class="hero-actions"><a class="primary" href="#buildLines">◈ Выбрать проект</a><a class="secondary" href="#activity">◉ Текущая операция</a></div>
         </div><div class="hero-art"><div class="orb"><div class="orb-inner">P<span>✦</span></div></div><div class="art-caption">PROJECT CONTROL <span>ISOLATED LANES</span></div></div></div>
-        <section class="surface active-job-panel" id="activity" aria-label="Текущая задача PegineLab" aria-live="polite">
+        <section class="surface active-job-panel" id="activity" aria-label="Текущая задача musikfed" aria-live="polite">
           <div class="surface-head"><div><small>LIVE · GLOBAL BUILD QUEUE</small><h3>Сейчас выполняется</h3></div><span id="activeJobState" class="tag neutral">Проверяем очередь…</span></div>
           <div class="active-job-body">
             <div><strong id="activeJobName">Получаем состояние заданий…</strong><p id="activeJobDescription" class="muted">Очередь YadroKreator общая, деревья проектов независимы.</p></div>
@@ -112,7 +112,7 @@
               <strong id="preflightStatus">—</strong><p id="preflightDetails" class="muted"></p>
               <img id="preflightDiagram" alt="Сгенерированная схема расположения загрузчика, ядра и rootfs" hidden />
             </div>
-            <div class="log-toolbar"><span class="led"></span><span id="logState">Выберите задачу</span><button id="fullBuildLog" class="text-btn" disabled>Показать полный архив</button><button id="clearView" class="text-btn">Очистить экран</button></div><pre id="log" class="terminal">PegineLab Firmware Factory
+            <div class="log-toolbar"><span class="led"></span><span id="logState">Выберите задачу</span><button id="fullBuildLog" class="text-btn" disabled>Показать полный архив</button><button id="clearView" class="text-btn">Очистить экран</button></div><pre id="log" class="terminal">musikfed Firmware Factory
 ─────────────────────────────────
 Здесь появится журнал компиляции.
 </pre><div class="terminal-footer"><span>LOGS / SQLITE / SYSTEMD</span><span id="logBytes">0 B</span></div>
@@ -205,7 +205,7 @@
           <summary>Аппаратный испытательный стенд на CORE — управление, SQLite и отчёты</summary>
           <div class="surface project-detail">
             <div class="surface-head"><h3>Проверка камеры после записи Helper на SD</h3></div>
-            <p>Стенд <code>/1tbdisk/PegineLab/projects/wifcam_helper</code> работает отдельно от сборки: диагностика микрофона, динамика, RTSP, качества изображения. Не подменяет прошивку и не встраивает Python в T23N.</p>
+            <p>Стенд <code>/1tbdisk/musikfed/projects/wifcam_helper</code> работает отдельно от сборки: диагностика микрофона, динамика, RTSP, качества изображения. Не подменяет прошивку и не встраивает Python в T23N.</p>
             <p>Исходники стенда: <code id="helperSourcePath">—</code>. Локальная панель <code>127.0.0.1:8765</code>, через SSH-туннель на Acer.</p>
           <div class="system-rows" style="margin:18px 0">
             <div><span>Git SHA Helper</span><b id="helperGitSha">—</b></div>
@@ -240,11 +240,11 @@
             <button id="systemStop" class="danger" type="button" disabled>■ Остановить весь проект</button>
             <button id="systemRefresh" class="secondary" type="button">◉ Проверить статус</button>
           </div>
-          <p class="muted">Остановка во время сборки прервёт компиляцию. Восстановление с Linux: <code>cd /1tbdisk/PegineLab/projects/YadroKreator &amp;&amp; bash start.sh</code>. С Windows: <code>ssh user@CORE</code>, затем <code>bash start.sh</code>. Кнопка запуска в отключённой панели работать не может; не выключайте сайт ради обновления GitHub.</p>
+          <p class="muted">Остановка во время сборки прервёт компиляцию. Восстановление с Linux: <code>cd /1tbdisk/musikfed/projects/YadroKreator &amp;&amp; bash start.sh</code>. С Windows: <code>ssh user@CORE</code>, затем <code>bash start.sh</code>. Кнопка запуска в отключённой панели работать не может; не выключайте сайт ради обновления GitHub.</p>
         </div>
         <div class="surface" id="githubProjectRegistry">
           <div class="surface-head"><div><small>GITHUB PROJECT SOURCES</small><h3>Подключение веток и независимых проектов</h3></div><span class="tag neutral">Только доверенный GitHub · musikfed</span></div>
-          <p class="muted">Добавление ветки к WIFICAM включает её в реальную SD-сборку с закреплением Git SHA. Новые проекты подключаются только вручную. Режим «Наблюдение» не компилирует ничего, а «Кандидат на сборку» требует peginelab.project.json в выбранной ветке и проверенного адаптера перед включением компиляции.</p>
+          <p class="muted">Добавление ветки к WIFICAM включает её в реальную SD-сборку с закреплением Git SHA. Новые проекты подключаются только вручную. Режим «Наблюдение» не компилирует ничего, а «Кандидат на сборку» требует musikfed.project.json в выбранной ветке и проверенного адаптера перед включением компиляции.</p>
           <div class="registry-grid">
             <form id="registerWificamBranch" class="registry-form">
               <h4>Новая ветка WIFICAM T23N</h4>
@@ -268,7 +268,7 @@
                 <option value="build">Кандидат на сборку — контракт ядра/прошивки</option>
               </select>
               <p class="muted" id="registryModeHint">Наблюдение не запускает сборку и не предполагает, что любой GitHub-проект является ядром.</p>
-              <a class="small-link" href="https://github.com/musikfed/YadroKreator/blob/feature/project-lanes-github-registry-20261104/docs/PROJECT_CONTRACT_RU.md" target="_blank" rel="noopener noreferrer">Формат подготовки проекта · PegineLab Contract v1</a>
+              <a class="small-link" href="https://github.com/musikfed/YadroKreator/blob/feature/project-lanes-github-registry-20261104/docs/PROJECT_CONTRACT_RU.md" target="_blank" rel="noopener noreferrer">Формат подготовки проекта · musikfed Contract v1</a>
               <button type="submit" class="secondary">+ Проверить GitHub и подключить проект</button>
             </form>
           </div>
@@ -316,7 +316,7 @@
         </div>
       </section>
     </div>
-    <footer class="footer"><span>© PegineLab · Firmware Factory</span><span>PRIVATE INFRASTRUCTURE <span class="footer-separator">·</span> BUILD WITH PURPOSE</span></footer>
+    <footer class="footer"><span>© musikfed · Firmware Factory</span><span>PRIVATE INFRASTRUCTURE <span class="footer-separator">·</span> BUILD WITH PURPOSE</span></footer>
   </main>
 </div>
 <div id="toast" class="toast" role="status"></div>
