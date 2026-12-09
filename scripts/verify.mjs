@@ -76,7 +76,9 @@ function checkAllPublishedText(directory, prefix = '') {
     if (item.isDirectory()) {
       checkAllPublishedText(absolute, relative + '/');
     } else if (item.isFile() && /\.(?:html?|json|md|txt|css|js|xml|svg)$/i.test(item.name)) {
-      checkPhoneFree(fs.readFileSync(absolute, 'utf8'), relative);
+      const published = fs.readFileSync(absolute, 'utf8');
+      checkPhoneFree(published, relative);
+      assert(!/peginelab/i.test(published), 'Retired lab reference in '+relative);
     }
   }
 }
