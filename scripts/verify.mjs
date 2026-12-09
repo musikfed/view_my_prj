@@ -62,7 +62,7 @@ for (const project of d.projects) {
   assert(/^\d{4}-\d{2}-\d{2}T/.test(project.created_at), 'Missing real GitHub creation date for '+project.id);
   assert(home.includes('data-project-id="'+project.id+'"'), 'Missing chronological card for '+project.id);
 }
-assert(fs.existsSync(new URL('assets/peginelab-mark.svg',root)), 'PL vector brand mark missing');
+assert(fs.existsSync(new URL('assets/portfolio-mark.svg',root)), 'PL vector brand mark missing');
 const hhPage=read('projects/analitikhhru/index.html');
 assert(hhPage.includes('sandbox="allow-scripts"') && hhPage.includes('https://musikfed.github.io/analitikhhru/'), 'Original HH demo iframe missing');
 assert(home.includes('market-radar-archive.svg') && hhPage.includes('pulse-market-archive.svg'), 'New Market Radar previews missing');
