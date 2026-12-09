@@ -85,9 +85,9 @@ footer{border-top:1px solid #25333e;margin-top:70px;padding:24px 0 36px;display:
 @media(max-width:550px){.spotlight-image{height:205px}.spotlight-info{padding:18px}.native-showcase iframe{height:550px}}
 @media(prefers-reduced-motion:reduce){.spotlight-card,.spotlight-image img,.tile .shot img{transition:none}.spotlight-card:hover,.spotlight-card:hover .spotlight-image img,.tile:hover .shot img{transform:none}}
 
-/* PegiNelab PL monogram: golden original brand palette, no decorative diamond. */
+/* musikfed PL monogram: golden original brand palette, no decorative diamond. */
 .wordmark .star{display:none}
-.wordmark::before{content:"";display:inline-block;flex:0 0 43px;width:43px;height:43px;background:url('/view_my_prj/assets/peginelab-mark.svg') center/contain no-repeat}
+.wordmark::before{content:"";display:inline-block;flex:0 0 43px;width:43px;height:43px;background:url('/view_my_prj/assets/portfolio-mark.svg') center/contain no-repeat}
 .wordmark{gap:9px;white-space:nowrap}
 .catalog-controls{display:flex;flex-wrap:wrap;gap:11px 16px;align-items:end;justify-content:flex-end}
 .catalog-controls label{color:#a9bdcc;font-size:12px;display:grid;gap:6px}
